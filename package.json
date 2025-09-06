@@ -1,0 +1,24 @@
+{
+  "name": "Noto-Sans-Arabic-Font-Face",
+  "version": "1.0.2",
+  "description": "Noto Sans Arabic Font Face",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ahmed3hamdan/Noto-Sans-Arabic-Font-Face.git"
+  },
+  "keywords": [
+    "font",
+    "fontface",
+    "arabic",
+    "noto-sans"
+  ],
+  "author": "Ahmed Hamdan",
+  "license": "OFL-1.1",
+  "bugs": {
+    "url": "https://github.com/ahmed3hamdan/Noto-Sans-Arabic-Font-Face/issues"
+  },
+  "files": [
+    "css/*",
+    "fonts/*"
+  ]
+}
